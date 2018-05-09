@@ -1,7 +1,3 @@
-Casacinema APIs are not working properly, they are wp v2 but there is a problem in the management of parameters as described in [https://github.com/Varying-Vagrant-Vagrants/VVV/issues/1062](https://github.com/Varying-Vagrant-Vagrants/VVV/issues/1062).
-
-The only solution to get the data is to scrape the HTML.
-
 # Categories scraping
 The address of the home page is: [https://www.casacinema.video/](https://www.casacinema.video/).
 In the home page we look for the following structure
