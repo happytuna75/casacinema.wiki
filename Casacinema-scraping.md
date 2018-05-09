@@ -46,6 +46,7 @@ that defines 3 different types of link to categories:
 * ```<li><a href="/genere/film/XXX/">Animazione</a></li>``` --> category `XXX`
 
 # Movies scraping
+## Single movie
 Once a category page is loaded, we look the following structure
 ```
 <li>
@@ -88,3 +89,22 @@ thumbnail: https://www.casacinema.video/wp-content/uploads/2018/05/Avengers-Infi
 link: https://www.casacinema.video/avengers-infinity-war.html
 IMBb rating: 9.0
 ```
+## Pagination
+Categories pages can be paginated, so when scraping such a page we look for the following structure
+```
+<div class="navigation">
+	<ul>
+		<li class="active"><a href="https://www.casacinema.video/genere/film/azione">1</a></li>
+		<li><a href="https://www.casacinema.video/genere/film/azione/page/2">2</a></li>
+		<li><a href="https://www.casacinema.video/genere/film/azione/page/3">3</a></li>
+		<li> … </li>
+		<li><a href="https://www.casacinema.video/genere/film/azione/page/158">158</a></li>
+		<li><a href="https://www.casacinema.video/genere/film/azione/page/2" >Pagina successiva &raquo;</a></li>
+	</ul>
+</div>
+```
+thad defines the list of links to the current and following pages
+* `<li class="active"><a href="XXX">N</a></li>` link to the current page, the link does NOT contain `/page/N`
+* `<li><a href="https://www.casacinema.video/genere/film/azione/page/N">N</a></li>` link to another page
+
+To fetch all the film pages of the current category, after loading the first page from the link to the category, we check the navigation structure looking for the first link that does not have the `class="active"` and come after the link that has `class="active"`, if we find it we load the related page, if not it means that the current one is the last page of the category.
