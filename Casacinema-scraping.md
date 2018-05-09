@@ -45,6 +45,11 @@ that defines 3 different types of link to categories:
 
 * ```<li><a href="/genere/film/XXX/">Animazione</a></li>``` --> category `XXX`
 
+Ad ogni categoria viene associato uno `slug` e un `name`:
+* `slug`: il valore dell'href nel link
+* `name`: la stringa che è compresa fra gli ultimi due / nello `slug` alla quale sono stati rimossi eventuali -
+Il link alla pagina di una categoria è dato da `https://www.casacinema.video` concatenato con lo `slug` (verificando che fra i due ci sia un / e che il link finisca con un /).
+
 # Movies scraping
 ## Single movie
 Once a category page is loaded, we look the following structure
