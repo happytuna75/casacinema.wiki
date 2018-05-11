@@ -9,15 +9,17 @@ CREATE TABLE `Category` (
 );
 
 CREATE TABLE `Film` (
-  `title` VARCHAR(255) NOT NULL PRIMARY KEY,
-  `year` <type> SMALLINT NOT NULL,
-  `lenght` <type> SMALLINT NOT NULL,
-  `director` <type> VARCHAR(255),
-  `country` <type>,  `link` TEXT NOT NULL,
-  `thumbnail` TEXT NOT NULL,
-  `imdb_id` VARCHAR(255),
-  `imdb_rating` DECIMAL(3,1),
-  `category` VARCHAR(255),
-  FOREIGN KEY (category) REFERENCES Category(slug)
+    `title` VARCHAR(255) NOT NULL PRIMARY KEY,
+    `year` SMALLINT NOT NULL DEFAULT 0,
+    `lenght` SMALLINT NOT NULL DEFAULT 0,
+    `director` VARCHAR(255) NOT NULL DEFAULT 'unkown',
+    `country` VARCHAR(255) NOT NULL DEFAULT 'unkown',
+    `link` VARCHAR(255) NOT NULL,
+    `thumbnail` VARCHAR(255),
+    `imdb_id` VARCHAR(255) NOT NULL DEFAULT 'unkown',
+    `imdb_rating` DECIMAL(3 , 1) NOT NULL DEFAULT 0,
+    `category` VARCHAR(255) NOT NULL ,
+    FOREIGN KEY (category)
+        REFERENCES Category (slug)
 );
 ```
