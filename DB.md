@@ -4,13 +4,18 @@
 ```
 CREATE TABLE `Category` (
   `slug` VARCHAR(255) NOT NULL PRIMARY KEY,
-  `name` TEXT NOT NULL
+  `name` TEXT NOT NULL,
+  `number_of_movies` SMALLINT NOT NULL DEFAULT 0
 );
 
 CREATE TABLE `Film` (
   `title` VARCHAR(255) NOT NULL PRIMARY KEY,
-  `link` TEXT NOT NULL,
+  `year` <type> SMALLINT NOT NULL,
+  `lenght` <type> SMALLINT NOT NULL,
+  `director` <type> VARCHAR(255),
+  `country` <type>,  `link` TEXT NOT NULL,
   `thumbnail` TEXT NOT NULL,
+  `imdb_id` VARCHAR(255),
   `imdb_rating` DECIMAL(3,1),
   `category` VARCHAR(255),
   FOREIGN KEY (category) REFERENCES Category(slug)
