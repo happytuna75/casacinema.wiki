@@ -7,9 +7,10 @@ Resources for MONGODB on Mac:
 Here follow a description of the DB in SQL terms and then the description of the MONGODB version.
 
 # SQL DB
-## Base entities: categories and films
+## Entities
 ![](https://www.lucidchart.com/publicSegments/view/bf672b8d-c807-4c5f-ba7f-513c309b26dc/image.jpeg)
 
+**Categories**
 ```
 CREATE TABLE `Category` (
   `slug` VARCHAR(255) NOT NULL PRIMARY KEY,
@@ -17,6 +18,7 @@ CREATE TABLE `Category` (
   `number_of_movies` SMALLINT NOT NULL DEFAULT 0
 );
 
+**Films**
 CREATE TABLE `Film` (
     `title` VARCHAR(255) NOT NULL PRIMARY KEY,
     `year` SMALLINT NOT NULL DEFAULT 0,
@@ -46,7 +48,7 @@ Our scenario will be mainly:
 Given this scenario, where categories and films are not presented together, with the goal to avoid duplication of data (embedding the category data in each film document) that would be not justified by performance requirements, we decided to adopt a reference based approach.
 Here's a reference to the one-to-may pattern: [https://docs.mongodb.com/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/](https://docs.mongodb.com/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/)
 
-## Base collections: categories and films
+## Collections
 **Categories**
 <img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/collection-categories.png?">
 
