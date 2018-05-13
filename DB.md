@@ -1,4 +1,13 @@
-# Base entities: categories and films
+The data could be stored in a traditional SQL DBMS, but their nature suggest to take advantage of a NOSQL DB like MONGODB.
+
+Resources for MONGODB on Mac:
+* installation instructions: [https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
+* Official GUI, Compass, choose Community Edition [https://www.mongodb.com/download-center?jmp=docs&_ga=2.204997206.718059014.1526154298-1114321020.1526154298#compass](https://www.mongodb.com/download-center?jmp=docs&_ga=2.204997206.718059014.1526154298-1114321020.1526154298#compass) 
+
+Here follow a description of the DB in SQL terms and then the description of the MONGODB version.
+
+# SQL DB
+## Base entities: categories and films
 ![](https://www.lucidchart.com/publicSegments/view/8d52f2a9-f310-4e5b-a141-e82201d7b220/image.jpeg)
 
 ```
@@ -23,3 +32,6 @@ CREATE TABLE `Film` (
         REFERENCES Category (slug)
 );
 ```
+
+# MONGODB
+## Base entities: categories and films
