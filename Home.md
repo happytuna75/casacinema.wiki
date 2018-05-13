@@ -8,3 +8,10 @@ For these and other reasons we develop a system comprising:
 * a simple website to run searchs and to admin the backend (make it fetch fresh data)
 * an iOS app to run searchs and to admin the backend (make it fetch fresh data)
 * and Android app to run searchs and to admin the backend (make it fetch fresh data)
+
+The technologies used in this project:
+* node.js
+* MONGODB
+* react.js for the website
+* swift for the iOS app
+* java for the Android app
