@@ -52,4 +52,4 @@ Here's a reference to the one-to-may pattern: [https://docs.mongodb.com/manual/t
 
 **Films**
 <img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/collection-films.png?">
-
+NOTE: the category_slug field is a reference to the category collection.
