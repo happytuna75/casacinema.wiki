@@ -52,10 +52,11 @@ Providing UI to access the APIs services.
   * Promises in node.j: [https://medium.com/dev-bits/writing-neat-asynchronous-node-js-code-with-promises-32ed3a4fd098](https://medium.com/dev-bits/writing-neat-asynchronous-node-js-code-with-promises-32ed3a4fd098)
 * **MONGODB**
   * Official documentation: [https://docs.mongodb.com/manual/core/document/](https://docs.mongodb.com/manual/core/document/)
-  * Thinking in documents: [https://www.mongodb.com/blog/post/thinking-documents-part-1?jmp=docs&_ga=2.245957314.718059014.1526154298-1114321020.1526154298](https://www.mongodb.com/blog/post/thinking-documents-part-1?jmp=docs&_ga=2.245957314.718059014.1526154298-1114321020.1526154298)
-  * installation instructions: [https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
+  * Mac installation instructions: [https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
   * Official GUI, Compass, choose Community Edition [https://www.mongodb.com/download-center?jmp=docs&_ga=2.204997206.718059014.1526154298-1114321020.1526154298#compass](https://www.mongodb.com/download-center?jmp=docs&_ga=2.204997206.718059014.1526154298-1114321020.1526154298#compass) 
   * MONGODB and node.js: [https://www.mongodb.com/blog/post/the-modern-application-stack-part-1-introducing-the-mean-stack](https://www.mongodb.com/blog/post/the-modern-application-stack-part-1-introducing-the-mean-stack), [https://www.mongodb.com/blog/post/the-modern-application-stack-part-2-using-mongodb-with-nodejs](https://www.mongodb.com/blog/post/the-modern-application-stack-part-2-using-mongodb-with-nodejs)
+  * Thinking in documents: [https://www.mongodb.com/blog/post/thinking-documents-part-1?jmp=docs&_ga=2.245957314.718059014.1526154298-1114321020.1526154298](https://www.mongodb.com/blog/post/thinking-documents-part-1?jmp=docs&_ga=2.245957314.718059014.1526154298-1114321020.1526154298)
+  * References and one-to-may pattern: [https://docs.mongodb.com/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/](https://docs.mongodb.com/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/)
 * **Cheerio (for scraping)**
   * GITHUB: [https://github.com/cheeriojs/cheerio](https://github.com/cheeriojs/cheerio)
   * Cheerio and node.js: https://www.digitalocean.com/community/tutorials/how-to-use-node-js-request-and-cheerio-to-set-up-simple-web-scraping](https://www.digitalocean.com/community/tutorials/how-to-use-node-js-request-and-cheerio-to-set-up-simple-web-scraping)
