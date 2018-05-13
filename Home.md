@@ -50,6 +50,7 @@ Providing UI to access the APIs services.
   * Official documentation: [https://nodejs.org/it/](https://nodejs.org/it/)
   * Promises: [https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about](https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about)
   * Promises in node.j: [https://medium.com/dev-bits/writing-neat-asynchronous-node-js-code-with-promises-32ed3a4fd098](https://medium.com/dev-bits/writing-neat-asynchronous-node-js-code-with-promises-32ed3a4fd098)
+* **Express.js (for the APIs framework)**: [http://expressjs.com/](http://expressjs.com/)
 * **MONGODB**
   * Official documentation: [https://docs.mongodb.com/manual/core/document/](https://docs.mongodb.com/manual/core/document/)
   * Mac installation instructions: [https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
