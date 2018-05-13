@@ -34,6 +34,19 @@ CREATE TABLE `Film` (
 ```
 
 # MONGODB
+Data in MongoDB has a flexible schema. Collections do not enforce document structure. Decisions that affect how you model data can affect application performance and database capacity.
+
+To model related data, MONGODB offer two alternatives:
+* embedded documents
+* references
+
+Our scenario will be mainly:
+* list the categories
+* list the films from a category
+so we decided to adopt a reference based approach.
+
+Here's a reference to the one-to-may pattern: [https://docs.mongodb.com/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/](https://docs.mongodb.com/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/)
+
 ## Base collections: categories and films
 **Categories**
 <img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/collection-categories.png?">
