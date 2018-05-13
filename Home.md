@@ -50,6 +50,10 @@ Providing UI to access the APIs services.
   * Official documentation: [https://nodejs.org/it/](https://nodejs.org/it/)
   * Promises: [https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about](https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about)
   * Promises in node.j: [https://medium.com/dev-bits/writing-neat-asynchronous-node-js-code-with-promises-32ed3a4fd098](https://medium.com/dev-bits/writing-neat-asynchronous-node-js-code-with-promises-32ed3a4fd098)
+* **Cheerio (for scraping)**
+  * GITHUB: [https://github.com/cheeriojs/cheerio](https://github.com/cheeriojs/cheerio)
+  * Cheerio and node.js: https://www.digitalocean.com/community/tutorials/how-to-use-node-js-request-and-cheerio-to-set-up-simple-web-scraping](https://www.digitalocean.com/community/tutorials/how-to-use-node-js-request-and-cheerio-to-set-up-simple-web-scraping)
+  * Interesting article on scraping and node.js: [https://medium.com/@designman/building-a-performant-web-scraper-in-node-js-5f4449674163](https://medium.com/@designman/building-a-performant-web-scraper-in-node-js-5f4449674163)
 * **Express.js (for the APIs framework)**: [http://expressjs.com/](http://expressjs.com/)
 * **MONGODB**
   * Official documentation: [https://docs.mongodb.com/manual/core/document/](https://docs.mongodb.com/manual/core/document/)
@@ -58,10 +62,6 @@ Providing UI to access the APIs services.
   * MONGODB and node.js: [https://www.mongodb.com/blog/post/the-modern-application-stack-part-1-introducing-the-mean-stack](https://www.mongodb.com/blog/post/the-modern-application-stack-part-1-introducing-the-mean-stack), [https://www.mongodb.com/blog/post/the-modern-application-stack-part-2-using-mongodb-with-nodejs](https://www.mongodb.com/blog/post/the-modern-application-stack-part-2-using-mongodb-with-nodejs)
   * Thinking in documents: [https://www.mongodb.com/blog/post/thinking-documents-part-1?jmp=docs&_ga=2.245957314.718059014.1526154298-1114321020.1526154298](https://www.mongodb.com/blog/post/thinking-documents-part-1?jmp=docs&_ga=2.245957314.718059014.1526154298-1114321020.1526154298)
   * References and one-to-may pattern: [https://docs.mongodb.com/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/](https://docs.mongodb.com/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/)
-* **Cheerio (for scraping)**
-  * GITHUB: [https://github.com/cheeriojs/cheerio](https://github.com/cheeriojs/cheerio)
-  * Cheerio and node.js: https://www.digitalocean.com/community/tutorials/how-to-use-node-js-request-and-cheerio-to-set-up-simple-web-scraping](https://www.digitalocean.com/community/tutorials/how-to-use-node-js-request-and-cheerio-to-set-up-simple-web-scraping)
-  * Interesting article on scraping and node.js: [https://medium.com/@designman/building-a-performant-web-scraper-in-node-js-5f4449674163](https://medium.com/@designman/building-a-performant-web-scraper-in-node-js-5f4449674163)
 * **react.js (for the website)**
 * **swift (for the iOS app)**
 * **java (for the Android app)**
