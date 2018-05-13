@@ -20,6 +20,7 @@ Written in node.js.
 
 ## APIs
 Written in node.js.
+
 Providing the following services:
 * fetch list of categories
 * fetch list of films for a category
@@ -31,14 +32,17 @@ Providing the following services:
 
 ## Website
 Written in react.js.
+
 Providing UI to access the APIs services.
 
 ## iOS app
 Native iOS app.
+
 Providing UI to access the APIs services.
 
 ## Android app
 Native Android app.
+
 Providing UI to access the APIs services.
 
 # Technologies
