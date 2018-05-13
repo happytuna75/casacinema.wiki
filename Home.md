@@ -11,7 +11,7 @@ For these and other reasons we develop a system comprising:
 * an iOS app to run searches and to admin the data collector (make it fetch fresh data)
 * and Android app to run searches and to admin the data collector (make it fetch fresh data)
 
-# Approach
+# Components
 
 ## Data collector
 Written in node.js.
