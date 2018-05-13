@@ -53,9 +53,11 @@ Here's a reference to the one-to-may pattern: [https://docs.mongodb.com/manual/t
 ## Collections
 **Categories**
 <img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/collection-categories.png?">
+Indexes:
 <img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/indexes_categories.png?">
 
 **Films**
 <img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/collection-films.png?">
 NOTE: the category_slug field is a reference to the category collection.
+Indexes:
 <img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/indexes_films.png?">
