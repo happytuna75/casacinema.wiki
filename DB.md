@@ -57,7 +57,7 @@ Indexes:
 <img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/indexes_categories.png?">
 
 **Films**
-<img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/collection-films.png?">
 NOTE: the category_slug field is a reference to the category collection.
+<img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/collection-films.png?">
 Indexes:
 <img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/indexes_films.png?">
