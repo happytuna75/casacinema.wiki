@@ -43,8 +43,7 @@ To model related data, MONGODB offer two alternatives:
 Our scenario will be mainly:
 * list the categories
 * list the films from a category
-so we decided to adopt a reference based approach.
-
+Given this scenario, where categories and films are not presented together, with the goal to avoid duplication of data (embedding the category data in each film document) that would be not justified by performance requirements, we decided to adopt a reference based approach.
 Here's a reference to the one-to-may pattern: [https://docs.mongodb.com/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/](https://docs.mongodb.com/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/)
 
 ## Base collections: categories and films
