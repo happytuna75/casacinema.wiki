@@ -34,4 +34,4 @@ CREATE TABLE `Film` (
 ```
 
 # MONGODB
-## Base entities: categories and films
+## Base collections: categories and films
