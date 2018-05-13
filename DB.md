@@ -8,7 +8,7 @@ Here follow a description of the DB in SQL terms and then the description of the
 
 # SQL DB
 ## Base entities: categories and films
-![](https://www.lucidchart.com/publicSegments/view/8d52f2a9-f310-4e5b-a141-e82201d7b220/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/ecaadade-31c1-4e83-a394-90643a5b2a9b/image.jpeg)
 
 ```
 CREATE TABLE `Category` (
