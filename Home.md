@@ -45,7 +45,12 @@ Native Android app.
 
 Providing UI to access the APIs services.
 
-# Technologies
+# Tech stack
+The main tech stack is MERN
+
+<img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/mern.png?">
+
+**Tools and technologies**
 * **node.js**
   * Official documentation: [https://nodejs.org/it/](https://nodejs.org/it/)
   * Promises: [https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about](https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about)
