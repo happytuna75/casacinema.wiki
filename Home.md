@@ -49,9 +49,12 @@ Providing UI to access the APIs services.
 * **node.js**
   * Official documentation: [https://nodejs.org/it/](https://nodejs.org/it/)
   * Promises: [https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about](https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about)
+  * Promises in node.j: [https://medium.com/dev-bits/writing-neat-asynchronous-node-js-code-with-promises-32ed3a4fd098](https://medium.com/dev-bits/writing-neat-asynchronous-node-js-code-with-promises-32ed3a4fd098)
 * **MONGODB**
-  * Official documentation [https://docs.mongodb.com/manual/core/document/](https://docs.mongodb.com/manual/core/document/)
-  * Thinking in documents [https://www.mongodb.com/blog/post/thinking-documents-part-1?jmp=docs&_ga=2.245957314.718059014.1526154298-1114321020.1526154298](https://www.mongodb.com/blog/post/thinking-documents-part-1?jmp=docs&_ga=2.245957314.718059014.1526154298-1114321020.1526154298)
+  * Official documentation: [https://docs.mongodb.com/manual/core/document/](https://docs.mongodb.com/manual/core/document/)
+  * Thinking in documents: [https://www.mongodb.com/blog/post/thinking-documents-part-1?jmp=docs&_ga=2.245957314.718059014.1526154298-1114321020.1526154298](https://www.mongodb.com/blog/post/thinking-documents-part-1?jmp=docs&_ga=2.245957314.718059014.1526154298-1114321020.1526154298)
+  * installation instructions: [https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
+  * Official GUI, Compass, choose Community Edition [https://www.mongodb.com/download-center?jmp=docs&_ga=2.204997206.718059014.1526154298-1114321020.1526154298#compass](https://www.mongodb.com/download-center?jmp=docs&_ga=2.204997206.718059014.1526154298-1114321020.1526154298#compass) 
   * MONGODB and node.js: [https://www.mongodb.com/blog/post/the-modern-application-stack-part-1-introducing-the-mean-stack](https://www.mongodb.com/blog/post/the-modern-application-stack-part-1-introducing-the-mean-stack), [https://www.mongodb.com/blog/post/the-modern-application-stack-part-2-using-mongodb-with-nodejs](https://www.mongodb.com/blog/post/the-modern-application-stack-part-2-using-mongodb-with-nodejs)
 * **Cheerio (for scraping)**
   * GITHUB: [https://github.com/cheeriojs/cheerio](https://github.com/cheeriojs/cheerio)
