@@ -35,3 +35,9 @@ CREATE TABLE `Film` (
 
 # MONGODB
 ## Base collections: categories and films
+**Categories**
+<img src="collection-categories.png">
+
+**Films**
+<img src="collection-films.png">
+
