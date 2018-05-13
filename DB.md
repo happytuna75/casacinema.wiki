@@ -17,8 +17,10 @@ CREATE TABLE `Category` (
   `name` TEXT NOT NULL,
   `number_of_movies` SMALLINT NOT NULL DEFAULT 0
 );
+```
 
 **Films**
+```
 CREATE TABLE `Film` (
     `title` VARCHAR(255) NOT NULL PRIMARY KEY,
     `year` SMALLINT NOT NULL DEFAULT 0,
