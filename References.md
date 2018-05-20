@@ -5,6 +5,7 @@
   * [JavaScript Module Pattern In Depth](http://www.adequatelygood.com/JavaScript-Module-Pattern-In-Depth.html)
   * [ComonJS Vs AMD](https://tomdale.net/2012/01/amd-is-not-the-answer/)
   * ES6 modules: [http://jsmodules.io/cjs.html](http://jsmodules.io/cjs.html), [http://exploringjs.com/es6/ch_modules.html](http://exploringjs.com/es6/ch_modules.html)
+  * [ES6 dead code elimination live demo and editor](http://rollupjs.org/)
 * **patterns**
   * [Learning JavaScript Design Patterns](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#modulepatternjavascript)
 
