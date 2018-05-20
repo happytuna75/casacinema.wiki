@@ -1,6 +1,8 @@
 # Javacript
 * **modules**
   * [Beginner's guide to modules](https://medium.freecodecamp.org/javascript-modules-a-beginner-s-guide-783f7d7a5fcc)
+  * [JavaScript Module Pattern In Depth](http://www.adequatelygood.com/JavaScript-Module-Pattern-In-Depth.html)
+  * ES6 modules: [http://jsmodules.io/cjs.html](http://jsmodules.io/cjs.html), [http://exploringjs.com/es6/ch_modules.html](http://exploringjs.com/es6/ch_modules.html)
 * **patterns**
   * [Learning JavaScript Design Patterns](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#modulepatternjavascript)
 
