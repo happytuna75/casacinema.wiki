@@ -3,6 +3,7 @@
   * [Beginner's guide to modules](https://medium.freecodecamp.org/javascript-modules-a-beginner-s-guide-783f7d7a5fcc)
   * [Module bundling](https://medium.freecodecamp.org/javascript-modules-part-2-module-bundling-5020383cf306)
   * [JavaScript Module Pattern In Depth](http://www.adequatelygood.com/JavaScript-Module-Pattern-In-Depth.html)
+  * [ComonJS Vs AMD](https://tomdale.net/2012/01/amd-is-not-the-answer/)
   * ES6 modules: [http://jsmodules.io/cjs.html](http://jsmodules.io/cjs.html), [http://exploringjs.com/es6/ch_modules.html](http://exploringjs.com/es6/ch_modules.html)
 * **patterns**
   * [Learning JavaScript Design Patterns](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#modulepatternjavascript)
