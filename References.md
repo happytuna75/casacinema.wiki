@@ -10,7 +10,8 @@
   * [Learning JavaScript Design Patterns](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#modulepatternjavascript)
 
 * **node.js**
-  * ES6: https://nodejs.org/en/docs/es6/
+  * [ES6 support](https://nodejs.org/en/docs/es6/)
+  * [ES6 modules](https://medium.com/@giltayar/native-es-modules-in-nodejs-status-and-future-directions-part-i-ee5ea3001f71)
   * mongodb: 
 
 # Mongodb
