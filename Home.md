@@ -51,9 +51,12 @@ The main tech stack is MERN
 <img src="https://github.com/happytuna75/casacinema/blob/master/docs/wiki%20images/mern.png?">
 
 **Tools and technologies**
+
+* **javascript**
+  * Promises: [https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about](https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about)
+  * async and wait: https://medium.com/@_bengarrison/javascript-es8-introducing-async-await-functions-7a471ec7de8a
 * **node.js**
   * Official documentation: [https://nodejs.org/it/](https://nodejs.org/it/)
-  * Promises: [https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about](https://developers.google.com/web/fundamentals/primers/promises#whats-all-the-fuss-about)
   * Promises in node.j: [https://medium.com/dev-bits/writing-neat-asynchronous-node-js-code-with-promises-32ed3a4fd098](https://medium.com/dev-bits/writing-neat-asynchronous-node-js-code-with-promises-32ed3a4fd098)
 * **Cheerio (for scraping)**
   * GITHUB: [https://github.com/cheeriojs/cheerio](https://github.com/cheeriojs/cheerio)
